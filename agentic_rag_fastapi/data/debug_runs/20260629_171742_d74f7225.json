@@ -1,0 +1,268 @@
+{
+  "query": "What latency measurements did Google report for the Sufficient Context Agent?",
+  "answer": "The context does not contain any information about Google reporting latency measurements for the Sufficient Context Agent. The provided context discusses the architecture and evaluation of Agentic RAG systems, but it does not mention latency measurements for the Sufficient Context Agent.",
+  "iterations": 2,
+  "context_sufficient": false,
+  "missing_information": [
+    "Specific latency measurements for the Sufficient Context Agent"
+  ],
+  "citations": [
+    {
+      "chunk_index": 14,
+      "text_preview": "(2025). InfoDeepSeek: Benchmarking Agentic Information Seeking for Retrieval-Augmented Generation. arXiv. https://doi.org/10.48550/arxiv.2505.15872\nCited by: 5",
+      "score": 0.354540079832077
+    },
+    {
+      "chunk_index": 13,
+      "text_preview": "https://doi.org/10.48550/arxiv.2506.10408\nCited by: 28\nSingh, A., Ehtesham, A., Kumar, S., & Khoei, T. T. (2025). Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG. arXiv. https://doi.or...",
+      "score": 0.317233145236969
+    },
+    {
+      "chunk_index": 12,
+      "text_preview": "References\nLiang, J., Su, G., Lin, H., Wu, Y., Zhao, R., & Li, Z. (2025). Reasoning RAG via System 1 or System 2: A Survey on Reasoning Agentic Retrieval-Augmented Generation for Industry Challenges. ...",
+      "score": 0.30512189865112305
+    },
+    {
+      "chunk_index": 9,
+      "text_preview": "4.Implement the Sufficient Context Node:The critical loop control. Create a highly instructed evaluator agent. Pass it the original_query and the newly populated retrieved_snippets. Instruct it to gen...",
+      "score": 0.30457866191864014
+    },
+    {
+      "chunk_index": 4,
+      "text_preview": "Iteration: Triggered by the feedback log, the system loops back. The Query Rewriter drafts new, highly specific queries, and the RAG Agent dives back into the data sources. Synthesis: Once the Suffici...",
+      "score": 0.297197550535202
+    }
+  ],
+  "trace": [
+    {
+      "iteration": 1,
+      "sub_queries": [
+        "What is the Sufficient Context Agent?",
+        "What latency measurements did Google report?",
+        "What are the key findings of Google's report on the Sufficient Context Agent?",
+        "How does Google define latency in the context of the Sufficient Context Agent?"
+      ],
+      "fanout_results": [
+        {
+          "sub_query": "What is the Sufficient Context Agent?",
+          "rewritten_query": "Sufficient Context Agent definition",
+          "retrieved": [
+            {
+              "chunk": "https://doi.org/10.48550/arxiv.2506.10408\nCited by: 28\nSingh, A., Ehtesham, A., Kumar, S., & Khoei, T. T. (2025). Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG. arXiv. https://doi.org/10.48550/arxiv.2501.09136\nCited by: 426\nXi, Y., Lin, J., Zhu, M., Xiao, Y., Ou, Z., Liu, J., Wan, T., Chen, B., Liu, W., Wang, Y., Tang, R., Zhang, W., & Yu, Y. (2025). InfoDeepSeek: Benchmarking Agentic Information Seeking for Retrieval-Augmented Generation.",
+              "score": 0.317233145236969,
+              "index": 13
+            },
+            {
+              "chunk": "References\nLiang, J., Su, G., Lin, H., Wu, Y., Zhao, R., & Li, Z. (2025). Reasoning RAG via System 1 or System 2: A Survey on Reasoning Agentic Retrieval-Augmented Generation for Industry Challenges. arXiv. https://doi.org/10.48550/arxiv.2506.10408\nCited by: 28\nSingh, A., Ehtesham, A., Kumar, S., & Khoei, T. T. (2025). Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG.",
+              "score": 0.30512189865112305,
+              "index": 12
+            },
+            {
+              "chunk": "4.Implement the Sufficient Context Node:The critical loop control. Create a highly instructed evaluator agent. Pass it the original_query and the newly populated retrieved_snippets. Instruct it to generate a brief intermediate_draft. If the draft fully answers the prompt, it sets is_context_sufficient to True. If it detects missing facts (e.g., \"The prompt asks for timeline, but snippets only provide budget\"), it sets the flag to False and populates the feedback_log.",
+              "score": 0.30457866191864014,
+              "index": 9
+            },
+            {
+              "chunk": "Iteration: Triggered by the feedback log, the system loops back. The Query Rewriter drafts new, highly specific queries, and the RAG Agent dives back into the data sources. Synthesis: Once the Sufficient Context Agent confirms all requirements are met, the Synthesis Agent compiles a final, grounded response. Academic Context & Benchmarking\nBuilding an Agentic RAG system requires understanding the metrics and benchmarks used to validate it. Evaluating agent-driven information seeking is notoriously difficult because standard datasets often rely on single-hop facts that do not stress-test iterative retrieval (Xi et al., 2025). Google evaluated their system using FramesQA in a cross-corpus setting\u2014forcing the Planner Agent to choose the correct database out of multiple distracting datasets.",
+              "score": 0.297197550535202,
+              "index": 4
+            },
+            {
+              "chunk": "A Planner Agent maps out the required information pathways (e.g., \"Check the finance database, then the engineering logs\"). A Query Rewriter then translates the overarching query into multiple, targeted search queries. Search (Fanout): The RAG Agent (or Search Fanout Agent) executes the refined queries in parallel across multiple databases, collecting snippets of information. The Sufficient Context Agent (The Core Innovation): Instead of immediately passing retrieved data to a generation model, this agent acts as a strict quality-control inspector. It performs three critical evaluations:\nRetrieved Snippet Analysis: It reads the actual text chunks to verify if the requested facts are explicitly present. Intermediate Draft Review: It generates a \"rough draft\" response and compares it against the original prompt to see if the model has enough grounding to answer comprehensively.",
+              "score": 0.2936466932296753,
+              "index": 2
+            }
+          ]
+        },
+        {
+          "sub_query": "What latency measurements did Google report?",
+          "rewritten_query": "\"Google latency measurements report\"",
+          "retrieved": [
+            {
+              "chunk": "Iteration: Triggered by the feedback log, the system loops back. The Query Rewriter drafts new, highly specific queries, and the RAG Agent dives back into the data sources. Synthesis: Once the Sufficient Context Agent confirms all requirements are met, the Synthesis Agent compiles a final, grounded response. Academic Context & Benchmarking\nBuilding an Agentic RAG system requires understanding the metrics and benchmarks used to validate it. Evaluating agent-driven information seeking is notoriously difficult because standard datasets often rely on single-hop facts that do not stress-test iterative retrieval (Xi et al., 2025). Google evaluated their system using FramesQA in a cross-corpus setting\u2014forcing the Planner Agent to choose the correct database out of multiple distracting datasets.",
+              "score": 0.27133962512016296,
+              "index": 4
+            },
+            {
+              "chunk": "It performs three critical evaluations:\nRetrieved Snippet Analysis: It reads the actual text chunks to verify if the requested facts are explicitly present. Intermediate Draft Review: It generates a \"rough draft\" response and compares it against the original prompt to see if the model has enough grounding to answer comprehensively. Missing Pieces Analysis: If gaps exist, it generates a specific \"Reason\" and \"Feedback\" log (e.g., \"Found medication data, but missing allergy history. Search specifically for adverse reactions.\"). Iteration: Triggered by the feedback log, the system loops back. The Query Rewriter drafts new, highly specific queries, and the RAG Agent dives back into the data sources.",
+              "score": 0.2332068383693695,
+              "index": 3
+            },
+            {
+              "chunk": "Core Architecture of Google's Agentic RAGWebsite\nBuilding a Proof of Concept (PoC) based on Google\u2019s Gemini Enterprise Agentic RAG framework requires shifting from a linear search paradigm to a dynamic, multi-agent orchestration model. Traditional, \"vanilla\" Retrieval-Augmented Generation (RAG) systems operate on a single-step retrieval process that frequently fails when handling multi-source, multi-hop queries. In real-world enterprise environments, information is rarely centralized; it is scattered across different \"islands\" of data. To address these limitations, the field is rapidly shifting toward Agentic RAG, which embeds autonomous decision-making, planning, and adaptive tool use directly into the retrieval loop (Singh et al., 2025). This approach mirrors \"System 2\" cognitive thinking\u2014enabling slow, deliberative, and adaptive reasoning where the model actively identifies knowledge gaps and iterates its search strategy rather than executing a static pipeline (Liang et al., 2025). Here is the context, architectural breakdown, and a practical roadmap for building a PoC that replicates the methodologies outlined in the Google Research publication.",
+              "score": 0.19584554433822632,
+              "index": 0
+            },
+            {
+              "chunk": "Evaluating agent-driven information seeking is notoriously difficult because standard datasets often rely on single-hop facts that do not stress-test iterative retrieval (Xi et al., 2025). Google evaluated their system using FramesQA in a cross-corpus setting\u2014forcing the Planner Agent to choose the correct database out of multiple distracting datasets. Their system achieved over 90% accuracy by refusing to \"guess\" when data was missing, opting instead to iterate. When building your PoC, you should prioritize evaluation datasets that demand aggregation across multiple documents to accurately measure the success of your Sufficient Context loop. Roadmap for Building Your PoC\nTo build this locally or in a cloud environment, you should utilize a graph-based agent framework (like LangGraph or AutoGen) that supports cyclic workflows and state management. 1.Define a Cross-Corpus Use Case:Avoid single-document QA.",
+              "score": 0.1859162151813507,
+              "index": 5
+            },
+            {
+              "chunk": "This approach mirrors \"System 2\" cognitive thinking\u2014enabling slow, deliberative, and adaptive reasoning where the model actively identifies knowledge gaps and iterates its search strategy rather than executing a static pipeline (Liang et al., 2025). Here is the context, architectural breakdown, and a practical roadmap for building a PoC that replicates the methodologies outlined in the Google Research publication. Agentic RAG\nTo replicate this system, your PoC must decompose the retrieval and generation process into specialized, role-playing agents. The Google framework operates across five distinct phases:\nOrchestration: A Root Agent parses the complex user query and delegates it. A Planner Agent maps out the required information pathways (e.g., \"Check the finance database, then the engineering logs\"). A Query Rewriter then translates the overarching query into multiple, targeted search queries.",
+              "score": 0.1753803938627243,
+              "index": 1
+            }
+          ]
+        },
+        {
+          "sub_query": "What are the key findings of Google's report on the Sufficient Context Agent?",
+          "rewritten_query": "\"Google Sufficient Context Agent report key findings\"",
+          "retrieved": [
+            {
+              "chunk": "Iteration: Triggered by the feedback log, the system loops back. The Query Rewriter drafts new, highly specific queries, and the RAG Agent dives back into the data sources. Synthesis: Once the Sufficient Context Agent confirms all requirements are met, the Synthesis Agent compiles a final, grounded response. Academic Context & Benchmarking\nBuilding an Agentic RAG system requires understanding the metrics and benchmarks used to validate it. Evaluating agent-driven information seeking is notoriously difficult because standard datasets often rely on single-hop facts that do not stress-test iterative retrieval (Xi et al., 2025). Google evaluated their system using FramesQA in a cross-corpus setting\u2014forcing the Planner Agent to choose the correct database out of multiple distracting datasets.",
+              "score": 0.4886566698551178,
+              "index": 4
+            },
+            {
+              "chunk": "Evaluating agent-driven information seeking is notoriously difficult because standard datasets often rely on single-hop facts that do not stress-test iterative retrieval (Xi et al., 2025). Google evaluated their system using FramesQA in a cross-corpus setting\u2014forcing the Planner Agent to choose the correct database out of multiple distracting datasets. Their system achieved over 90% accuracy by refusing to \"guess\" when data was missing, opting instead to iterate. When building your PoC, you should prioritize evaluation datasets that demand aggregation across multiple documents to accurately measure the success of your Sufficient Context loop. Roadmap for Building Your PoC\nTo build this locally or in a cloud environment, you should utilize a graph-based agent framework (like LangGraph or AutoGen) that supports cyclic workflows and state management. 1.Define a Cross-Corpus Use Case:Avoid single-document QA.",
+              "score": 0.46782559156417847,
+              "index": 5
+            },
+            {
+              "chunk": "This approach mirrors \"System 2\" cognitive thinking\u2014enabling slow, deliberative, and adaptive reasoning where the model actively identifies knowledge gaps and iterates its search strategy rather than executing a static pipeline (Liang et al., 2025). Here is the context, architectural breakdown, and a practical roadmap for building a PoC that replicates the methodologies outlined in the Google Research publication. Agentic RAG\nTo replicate this system, your PoC must decompose the retrieval and generation process into specialized, role-playing agents. The Google framework operates across five distinct phases:\nOrchestration: A Root Agent parses the complex user query and delegates it. A Planner Agent maps out the required information pathways (e.g., \"Check the finance database, then the engineering logs\"). A Query Rewriter then translates the overarching query into multiple, targeted search queries.",
+              "score": 0.4377577006816864,
+              "index": 1
+            },
+            {
+              "chunk": "A Planner Agent maps out the required information pathways (e.g., \"Check the finance database, then the engineering logs\"). A Query Rewriter then translates the overarching query into multiple, targeted search queries. Search (Fanout): The RAG Agent (or Search Fanout Agent) executes the refined queries in parallel across multiple databases, collecting snippets of information. The Sufficient Context Agent (The Core Innovation): Instead of immediately passing retrieved data to a generation model, this agent acts as a strict quality-control inspector. It performs three critical evaluations:\nRetrieved Snippet Analysis: It reads the actual text chunks to verify if the requested facts are explicitly present. Intermediate Draft Review: It generates a \"rough draft\" response and compares it against the original prompt to see if the model has enough grounding to answer comprehensively.",
+              "score": 0.4376894235610962,
+              "index": 2
+            },
+            {
+              "chunk": "Core Architecture of Google's Agentic RAGWebsite\nBuilding a Proof of Concept (PoC) based on Google\u2019s Gemini Enterprise Agentic RAG framework requires shifting from a linear search paradigm to a dynamic, multi-agent orchestration model. Traditional, \"vanilla\" Retrieval-Augmented Generation (RAG) systems operate on a single-step retrieval process that frequently fails when handling multi-source, multi-hop queries. In real-world enterprise environments, information is rarely centralized; it is scattered across different \"islands\" of data. To address these limitations, the field is rapidly shifting toward Agentic RAG, which embeds autonomous decision-making, planning, and adaptive tool use directly into the retrieval loop (Singh et al., 2025). This approach mirrors \"System 2\" cognitive thinking\u2014enabling slow, deliberative, and adaptive reasoning where the model actively identifies knowledge gaps and iterates its search strategy rather than executing a static pipeline (Liang et al., 2025). Here is the context, architectural breakdown, and a practical roadmap for building a PoC that replicates the methodologies outlined in the Google Research publication.",
+              "score": 0.4284001588821411,
+              "index": 0
+            }
+          ]
+        },
+        {
+          "sub_query": "How does Google define latency in the context of the Sufficient Context Agent?",
+          "rewritten_query": "\"Google Sufficient Context Agent latency definition\"",
+          "retrieved": [
+            {
+              "chunk": "Iteration: Triggered by the feedback log, the system loops back. The Query Rewriter drafts new, highly specific queries, and the RAG Agent dives back into the data sources. Synthesis: Once the Sufficient Context Agent confirms all requirements are met, the Synthesis Agent compiles a final, grounded response. Academic Context & Benchmarking\nBuilding an Agentic RAG system requires understanding the metrics and benchmarks used to validate it. Evaluating agent-driven information seeking is notoriously difficult because standard datasets often rely on single-hop facts that do not stress-test iterative retrieval (Xi et al., 2025). Google evaluated their system using FramesQA in a cross-corpus setting\u2014forcing the Planner Agent to choose the correct database out of multiple distracting datasets.",
+              "score": 0.4312226474285126,
+              "index": 4
+            },
+            {
+              "chunk": "Core Architecture of Google's Agentic RAGWebsite\nBuilding a Proof of Concept (PoC) based on Google\u2019s Gemini Enterprise Agentic RAG framework requires shifting from a linear search paradigm to a dynamic, multi-agent orchestration model. Traditional, \"vanilla\" Retrieval-Augmented Generation (RAG) systems operate on a single-step retrieval process that frequently fails when handling multi-source, multi-hop queries. In real-world enterprise environments, information is rarely centralized; it is scattered across different \"islands\" of data. To address these limitations, the field is rapidly shifting toward Agentic RAG, which embeds autonomous decision-making, planning, and adaptive tool use directly into the retrieval loop (Singh et al., 2025). This approach mirrors \"System 2\" cognitive thinking\u2014enabling slow, deliberative, and adaptive reasoning where the model actively identifies knowledge gaps and iterates its search strategy rather than executing a static pipeline (Liang et al., 2025). Here is the context, architectural breakdown, and a practical roadmap for building a PoC that replicates the methodologies outlined in the Google Research publication.",
+              "score": 0.3971274495124817,
+              "index": 0
+            },
+            {
+              "chunk": "Evaluating agent-driven information seeking is notoriously difficult because standard datasets often rely on single-hop facts that do not stress-test iterative retrieval (Xi et al., 2025). Google evaluated their system using FramesQA in a cross-corpus setting\u2014forcing the Planner Agent to choose the correct database out of multiple distracting datasets. Their system achieved over 90% accuracy by refusing to \"guess\" when data was missing, opting instead to iterate. When building your PoC, you should prioritize evaluation datasets that demand aggregation across multiple documents to accurately measure the success of your Sufficient Context loop. Roadmap for Building Your PoC\nTo build this locally or in a cloud environment, you should utilize a graph-based agent framework (like LangGraph or AutoGen) that supports cyclic workflows and state management. 1.Define a Cross-Corpus Use Case:Avoid single-document QA.",
+              "score": 0.3829469084739685,
+              "index": 5
+            },
+            {
+              "chunk": "https://doi.org/10.48550/arxiv.2506.10408\nCited by: 28\nSingh, A., Ehtesham, A., Kumar, S., & Khoei, T. T. (2025). Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG. arXiv. https://doi.org/10.48550/arxiv.2501.09136\nCited by: 426\nXi, Y., Lin, J., Zhu, M., Xiao, Y., Ou, Z., Liu, J., Wan, T., Chen, B., Liu, W., Wang, Y., Tang, R., Zhang, W., & Yu, Y. (2025). InfoDeepSeek: Benchmarking Agentic Information Seeking for Retrieval-Augmented Generation.",
+              "score": 0.36038103699684143,
+              "index": 13
+            },
+            {
+              "chunk": "(2025). InfoDeepSeek: Benchmarking Agentic Information Seeking for Retrieval-Augmented Generation. arXiv. https://doi.org/10.48550/arxiv.2505.15872\nCited by: 5",
+              "score": 0.354540079832077,
+              "index": 14
+            }
+          ]
+        }
+      ],
+      "aggregated_context": "https://doi.org/10.48550/arxiv.2506.10408\nCited by: 28\nSingh, A., Ehtesham, A., Kumar, S., & Khoei, T. T. (2025). Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG. arXiv. https://doi.org/10.48550/arxiv.2501.09136\nCited by: 426\nXi, Y., Lin, J., Zhu, M., Xiao, Y., Ou, Z., Liu, J., Wan, T., Chen, B., Liu, W., Wang, Y., Tang, R., Zhang, W., & Yu, Y. (2025). InfoDeepSeek: Benchmarking Agentic Information Seeking for Retrieval-Augmented Generation.\n\nReferences\nLiang, J., Su, G., Lin, H., Wu, Y., Zhao, R., & Li, Z. (2025). Reasoning RAG via System 1 or System 2: A Survey on Reasoning Agentic Retrieval-Augmented Generation for Industry Challenges. arXiv. https://doi.org/10.48550/arxiv.2506.10408\nCited by: 28\nSingh, A., Ehtesham, A., Kumar, S., & Khoei, T. T. (2025). Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG.\n\n4.Implement the Sufficient Context Node:The critical loop control. Create a highly instructed evaluator agent. Pass it the original_query and the newly populated retrieved_snippets. Instruct it to generate a brief intermediate_draft. If the draft fully answers the prompt, it sets is_context_sufficient to True. If it detects missing facts (e.g., \"The prompt asks for timeline, but snippets only provide budget\"), it sets the flag to False and populates the feedback_log.\n\nIteration: Triggered by the feedback log, the system loops back. The Query Rewriter drafts new, highly specific queries, and the RAG Agent dives back into the data sources. Synthesis: Once the Sufficient Context Agent confirms all requirements are met, the Synthesis Agent compiles a final, grounded response. Academic Context & Benchmarking\nBuilding an Agentic RAG system requires understanding the metrics and benchmarks used to validate it. Evaluating agent-driven information seeking is notoriously difficult because standard datasets often rely on single-hop facts that do not stress-test iterative retrieval (Xi et al., 2025). Google evaluated their system using FramesQA in a cross-corpus setting\u2014forcing the Planner Agent to choose the correct database out of multiple distracting datasets.\n\nA Planner Agent maps out the required information pathways (e.g., \"Check the finance database, then the engineering logs\"). A Query Rewriter then translates the overarching query into multiple, targeted search queries. Search (Fanout): The RAG Agent (or Search Fanout Agent) executes the refined queries in parallel across multiple databases, collecting snippets of information. The Sufficient Context Agent (The Core Innovation): Instead of immediately passing retrieved data to a generation model, this agent acts as a strict quality-control inspector. It performs three critical evaluations:\nRetrieved Snippet Analysis: It reads the actual text chunks to verify if the requested facts are explicitly present. Intermediate Draft Review: It generates a \"rough draft\" response and compares it against the original prompt to see if the model has enough grounding to answer comprehensively.\n\nIt performs three critical evaluations:\nRetrieved Snippet Analysis: It reads the actual text chunks to verify if the requested facts are explicitly present. Intermediate Draft Review: It generates a \"rough draft\" response and compares it against the original prompt to see if the model has enough grounding to answer comprehensively. Missing Pieces Analysis: If gaps exist, it generates a specific \"Reason\" and \"Feedback\" log (e.g., \"Found medication data, but missing allergy history. Search specifically for adverse reactions.\"). Iteration: Triggered by the feedback log, the system loops back. The Query Rewriter drafts new, highly specific queries, and the RAG Agent dives back into the data sources.\n\nCore Architecture of Google's Agentic RAGWebsite\nBuilding a Proof of Concept (PoC) based on Google\u2019s Gemini Enterprise Agentic RAG framework requires shifting from a linear search paradigm to a dynamic, multi-agent orchestration model. Traditional, \"vanilla\" Retrieval-Augmented Generation (RAG) systems operate on a single-step retrieval process that frequently fails when handling multi-source, multi-hop queries. In real-world enterprise environments, information is rarely centralized; it is scattered across different \"islands\" of data. To address these limitations, the field is rapidly shifting toward Agentic RAG, which embeds autonomous decision-making, planning, and adaptive tool use directly into the retrieval loop (Singh et al., 2025). This approach mirrors \"System 2\" cognitive thinking\u2014enabling slow, deliberative, and adaptive reasoning where the model actively identifies knowledge gaps and iterates its search strategy rather than executing a static pipeline (Liang et al., 2025). Here is the context, architectural breakdown, and a practical roadmap for building a PoC that replicates the methodologies outlined in the Google Research publication.\n\nEvaluating agent-driven information seeking is notoriously difficult because standard datasets often rely on single-hop facts that do not stress-test iterative retrieval (Xi et al., 2025). Google evaluated their system using FramesQA in a cross-corpus setting\u2014forcing the Planner Agent to choose the correct database out of multiple distracting datasets. Their system achieved over 90% accuracy by refusing to \"guess\" when data was missing, opting instead to iterate. When building your PoC, you should prioritize evaluation datasets that demand aggregation across multiple documents to accurately measure the success of your Sufficient Context loop. Roadmap for Building Your PoC\nTo build this locally or in a cloud environment, you should utilize a graph-based agent framework (like LangGraph or AutoGen) that supports cyclic workflows and state management. 1.Define a Cross-Corpus Use Case:Avoid single-document QA.\n\nThis approach mirrors \"System 2\" cognitive thinking\u2014enabling slow, deliberative, and adaptive reasoning where the model actively identifies knowledge gaps and iterates its search strategy rather than executing a static pipeline (Liang et al., 2025). Here is the context, architectural breakdown, and a practical roadmap for building a PoC that replicates the methodologies outlined in the Google Research publication. Agentic RAG\nTo replicate this system, your PoC must decompose the retrieval and generation process into specialized, role-playing agents. The Google framework operates across five distinct phases:\nOrchestration: A Root Agent parses the complex user query and delegates it. A Planner Agent maps out the required information pathways (e.g., \"Check the finance database, then the engineering logs\"). A Query Rewriter then translates the overarching query into multiple, targeted search queries.\n\n(2025). InfoDeepSeek: Benchmarking Agentic Information Seeking for Retrieval-Augmented Generation. arXiv. https://doi.org/10.48550/arxiv.2505.15872\nCited by: 5",
+      "intermediate_draft": "Based on the provided context, it appears that the question is asking about the latency measurements reported by Google for the Sufficient Context Agent in their Agentic Retrieval-Augmented Generation (RAG) system. However, after reviewing the context, I was unable to find any specific information regarding latency measurements for the Sufficient Context Agent.\n\nThe context primarily discusses the architecture and components of Google's Agentic RAG system, including the Sufficient Context Agent, as well as the challenges of evaluating agent-driven information seeking and the importance of using cross-corpus settings and iterative retrieval. It also provides a roadmap for building a proof of concept (PoC) based on Google's Gemini Enterprise Agentic RAG framework.\n\nIf the user is looking for information on latency measurements, I would recommend searching for additional sources or publications from Google that may provide more detailed information on the performance of their Agentic RAG system, including latency measurements for the Sufficient Context Agent.",
+      "sufficient_context_result": {
+        "is_context_sufficient": false,
+        "missing_information": [
+          "Specific latency measurements for the Sufficient Context Agent"
+        ],
+        "feedback_log": "Search for publications or sources from Google that provide latency measurements for the Sufficient Context Agent in their Agentic RAG system",
+        "reasoning_summary": "The context discusses the architecture and components of Google's Agentic RAG system, but does not provide specific latency measurements for the Sufficient Context Agent, making it insufficient to answer the user's question",
+        "evidence_type": "partial"
+      }
+    },
+    {
+      "iteration": 2,
+      "sub_queries": [
+        "\"Sufficient Context Agent latency measurements\"",
+        "\"Google Agentic RAG Sufficient Context Agent latency measurements\""
+      ],
+      "fanout_results": [
+        {
+          "sub_query": "\"Sufficient Context Agent latency measurements\"",
+          "rewritten_query": "\"Sufficient Context Agent latency metrics\"",
+          "retrieved": [
+            {
+              "chunk": "https://doi.org/10.48550/arxiv.2506.10408\nCited by: 28\nSingh, A., Ehtesham, A., Kumar, S., & Khoei, T. T. (2025). Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG. arXiv. https://doi.org/10.48550/arxiv.2501.09136\nCited by: 426\nXi, Y., Lin, J., Zhu, M., Xiao, Y., Ou, Z., Liu, J., Wan, T., Chen, B., Liu, W., Wang, Y., Tang, R., Zhang, W., & Yu, Y. (2025). InfoDeepSeek: Benchmarking Agentic Information Seeking for Retrieval-Augmented Generation.",
+              "score": 0.44494548439979553,
+              "index": 13
+            },
+            {
+              "chunk": "Iteration: Triggered by the feedback log, the system loops back. The Query Rewriter drafts new, highly specific queries, and the RAG Agent dives back into the data sources. Synthesis: Once the Sufficient Context Agent confirms all requirements are met, the Synthesis Agent compiles a final, grounded response. Academic Context & Benchmarking\nBuilding an Agentic RAG system requires understanding the metrics and benchmarks used to validate it. Evaluating agent-driven information seeking is notoriously difficult because standard datasets often rely on single-hop facts that do not stress-test iterative retrieval (Xi et al., 2025). Google evaluated their system using FramesQA in a cross-corpus setting\u2014forcing the Planner Agent to choose the correct database out of multiple distracting datasets.",
+              "score": 0.43973252177238464,
+              "index": 4
+            },
+            {
+              "chunk": "(2025). InfoDeepSeek: Benchmarking Agentic Information Seeking for Retrieval-Augmented Generation. arXiv. https://doi.org/10.48550/arxiv.2505.15872\nCited by: 5",
+              "score": 0.41439199447631836,
+              "index": 14
+            },
+            {
+              "chunk": "Evaluating agent-driven information seeking is notoriously difficult because standard datasets often rely on single-hop facts that do not stress-test iterative retrieval (Xi et al., 2025). Google evaluated their system using FramesQA in a cross-corpus setting\u2014forcing the Planner Agent to choose the correct database out of multiple distracting datasets. Their system achieved over 90% accuracy by refusing to \"guess\" when data was missing, opting instead to iterate. When building your PoC, you should prioritize evaluation datasets that demand aggregation across multiple documents to accurately measure the success of your Sufficient Context loop. Roadmap for Building Your PoC\nTo build this locally or in a cloud environment, you should utilize a graph-based agent framework (like LangGraph or AutoGen) that supports cyclic workflows and state management. 1.Define a Cross-Corpus Use Case:Avoid single-document QA.",
+              "score": 0.3724958896636963,
+              "index": 5
+            },
+            {
+              "chunk": "References\nLiang, J., Su, G., Lin, H., Wu, Y., Zhao, R., & Li, Z. (2025). Reasoning RAG via System 1 or System 2: A Survey on Reasoning Agentic Retrieval-Augmented Generation for Industry Challenges. arXiv. https://doi.org/10.48550/arxiv.2506.10408\nCited by: 28\nSingh, A., Ehtesham, A., Kumar, S., & Khoei, T. T. (2025). Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG.",
+              "score": 0.3427865505218506,
+              "index": 12
+            }
+          ]
+        },
+        {
+          "sub_query": "\"Google Agentic RAG Sufficient Context Agent latency measurements\"",
+          "rewritten_query": "\"RAG agent latency measurements in Google Agentic with sufficient context\"",
+          "retrieved": [
+            {
+              "chunk": "Iteration: Triggered by the feedback log, the system loops back. The Query Rewriter drafts new, highly specific queries, and the RAG Agent dives back into the data sources. Synthesis: Once the Sufficient Context Agent confirms all requirements are met, the Synthesis Agent compiles a final, grounded response. Academic Context & Benchmarking\nBuilding an Agentic RAG system requires understanding the metrics and benchmarks used to validate it. Evaluating agent-driven information seeking is notoriously difficult because standard datasets often rely on single-hop facts that do not stress-test iterative retrieval (Xi et al., 2025). Google evaluated their system using FramesQA in a cross-corpus setting\u2014forcing the Planner Agent to choose the correct database out of multiple distracting datasets.",
+              "score": 0.5691253542900085,
+              "index": 4
+            },
+            {
+              "chunk": "Core Architecture of Google's Agentic RAGWebsite\nBuilding a Proof of Concept (PoC) based on Google\u2019s Gemini Enterprise Agentic RAG framework requires shifting from a linear search paradigm to a dynamic, multi-agent orchestration model. Traditional, \"vanilla\" Retrieval-Augmented Generation (RAG) systems operate on a single-step retrieval process that frequently fails when handling multi-source, multi-hop queries. In real-world enterprise environments, information is rarely centralized; it is scattered across different \"islands\" of data. To address these limitations, the field is rapidly shifting toward Agentic RAG, which embeds autonomous decision-making, planning, and adaptive tool use directly into the retrieval loop (Singh et al., 2025). This approach mirrors \"System 2\" cognitive thinking\u2014enabling slow, deliberative, and adaptive reasoning where the model actively identifies knowledge gaps and iterates its search strategy rather than executing a static pipeline (Liang et al., 2025). Here is the context, architectural breakdown, and a practical roadmap for building a PoC that replicates the methodologies outlined in the Google Research publication.",
+              "score": 0.4633830785751343,
+              "index": 0
+            },
+            {
+              "chunk": "https://doi.org/10.48550/arxiv.2506.10408\nCited by: 28\nSingh, A., Ehtesham, A., Kumar, S., & Khoei, T. T. (2025). Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG. arXiv. https://doi.org/10.48550/arxiv.2501.09136\nCited by: 426\nXi, Y., Lin, J., Zhu, M., Xiao, Y., Ou, Z., Liu, J., Wan, T., Chen, B., Liu, W., Wang, Y., Tang, R., Zhang, W., & Yu, Y. (2025). InfoDeepSeek: Benchmarking Agentic Information Seeking for Retrieval-Augmented Generation.",
+              "score": 0.4517214298248291,
+              "index": 13
+            },
+            {
+              "chunk": "(2025). InfoDeepSeek: Benchmarking Agentic Information Seeking for Retrieval-Augmented Generation. arXiv. https://doi.org/10.48550/arxiv.2505.15872\nCited by: 5",
+              "score": 0.41206634044647217,
+              "index": 14
+            },
+            {
+              "chunk": "References\nLiang, J., Su, G., Lin, H., Wu, Y., Zhao, R., & Li, Z. (2025). Reasoning RAG via System 1 or System 2: A Survey on Reasoning Agentic Retrieval-Augmented Generation for Industry Challenges. arXiv. https://doi.org/10.48550/arxiv.2506.10408\nCited by: 28\nSingh, A., Ehtesham, A., Kumar, S., & Khoei, T. T. (2025). Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG.",
+              "score": 0.3957545757293701,
+              "index": 12
+            }
+          ]
+        }
+      ],
+      "aggregated_context": "https://doi.org/10.48550/arxiv.2506.10408\nCited by: 28\nSingh, A., Ehtesham, A., Kumar, S., & Khoei, T. T. (2025). Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG. arXiv. https://doi.org/10.48550/arxiv.2501.09136\nCited by: 426\nXi, Y., Lin, J., Zhu, M., Xiao, Y., Ou, Z., Liu, J., Wan, T., Chen, B., Liu, W., Wang, Y., Tang, R., Zhang, W., & Yu, Y. (2025). InfoDeepSeek: Benchmarking Agentic Information Seeking for Retrieval-Augmented Generation.\n\nIteration: Triggered by the feedback log, the system loops back. The Query Rewriter drafts new, highly specific queries, and the RAG Agent dives back into the data sources. Synthesis: Once the Sufficient Context Agent confirms all requirements are met, the Synthesis Agent compiles a final, grounded response. Academic Context & Benchmarking\nBuilding an Agentic RAG system requires understanding the metrics and benchmarks used to validate it. Evaluating agent-driven information seeking is notoriously difficult because standard datasets often rely on single-hop facts that do not stress-test iterative retrieval (Xi et al., 2025). Google evaluated their system using FramesQA in a cross-corpus setting\u2014forcing the Planner Agent to choose the correct database out of multiple distracting datasets.\n\n(2025). InfoDeepSeek: Benchmarking Agentic Information Seeking for Retrieval-Augmented Generation. arXiv. https://doi.org/10.48550/arxiv.2505.15872\nCited by: 5\n\nEvaluating agent-driven information seeking is notoriously difficult because standard datasets often rely on single-hop facts that do not stress-test iterative retrieval (Xi et al., 2025). Google evaluated their system using FramesQA in a cross-corpus setting\u2014forcing the Planner Agent to choose the correct database out of multiple distracting datasets. Their system achieved over 90% accuracy by refusing to \"guess\" when data was missing, opting instead to iterate. When building your PoC, you should prioritize evaluation datasets that demand aggregation across multiple documents to accurately measure the success of your Sufficient Context loop. Roadmap for Building Your PoC\nTo build this locally or in a cloud environment, you should utilize a graph-based agent framework (like LangGraph or AutoGen) that supports cyclic workflows and state management. 1.Define a Cross-Corpus Use Case:Avoid single-document QA.\n\nReferences\nLiang, J., Su, G., Lin, H., Wu, Y., Zhao, R., & Li, Z. (2025). Reasoning RAG via System 1 or System 2: A Survey on Reasoning Agentic Retrieval-Augmented Generation for Industry Challenges. arXiv. https://doi.org/10.48550/arxiv.2506.10408\nCited by: 28\nSingh, A., Ehtesham, A., Kumar, S., & Khoei, T. T. (2025). Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG.\n\nCore Architecture of Google's Agentic RAGWebsite\nBuilding a Proof of Concept (PoC) based on Google\u2019s Gemini Enterprise Agentic RAG framework requires shifting from a linear search paradigm to a dynamic, multi-agent orchestration model. Traditional, \"vanilla\" Retrieval-Augmented Generation (RAG) systems operate on a single-step retrieval process that frequently fails when handling multi-source, multi-hop queries. In real-world enterprise environments, information is rarely centralized; it is scattered across different \"islands\" of data. To address these limitations, the field is rapidly shifting toward Agentic RAG, which embeds autonomous decision-making, planning, and adaptive tool use directly into the retrieval loop (Singh et al., 2025). This approach mirrors \"System 2\" cognitive thinking\u2014enabling slow, deliberative, and adaptive reasoning where the model actively identifies knowledge gaps and iterates its search strategy rather than executing a static pipeline (Liang et al., 2025). Here is the context, architectural breakdown, and a practical roadmap for building a PoC that replicates the methodologies outlined in the Google Research publication.",
+      "intermediate_draft": "Based on the provided context, it appears that the specific latency measurements reported by Google for the Sufficient Context Agent are not explicitly mentioned. The context discusses the evaluation of Google's Agentic RAG system using FramesQA in a cross-corpus setting, where the system achieved over 90% accuracy by iterating when data was missing. However, it does not provide detailed latency measurements for the Sufficient Context Agent. To find the exact latency measurements, it may be necessary to consult the original Google Research publication or related academic papers for more specific information on the performance metrics of the Sufficient Context Agent.",
+      "sufficient_context_result": {
+        "is_context_sufficient": false,
+        "missing_information": [
+          "Specific latency measurements for the Sufficient Context Agent"
+        ],
+        "feedback_log": "Search for Google Research publications or academic papers that report latency measurements for the Sufficient Context Agent",
+        "reasoning_summary": "The context discusses the evaluation of Google's Agentic RAG system but does not provide explicit latency measurements for the Sufficient Context Agent, making it insufficient to answer the user's question",
+        "evidence_type": "partial"
+      }
+    }
+  ],
+  "final_context": "https://doi.org/10.48550/arxiv.2506.10408\nCited by: 28\nSingh, A., Ehtesham, A., Kumar, S., & Khoei, T. T. (2025). Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG. arXiv. https://doi.org/10.48550/arxiv.2501.09136\nCited by: 426\nXi, Y., Lin, J., Zhu, M., Xiao, Y., Ou, Z., Liu, J., Wan, T., Chen, B., Liu, W., Wang, Y., Tang, R., Zhang, W., & Yu, Y. (2025). InfoDeepSeek: Benchmarking Agentic Information Seeking for Retrieval-Augmented Generation.\n\nIteration: Triggered by the feedback log, the system loops back. The Query Rewriter drafts new, highly specific queries, and the RAG Agent dives back into the data sources. Synthesis: Once the Sufficient Context Agent confirms all requirements are met, the Synthesis Agent compiles a final, grounded response. Academic Context & Benchmarking\nBuilding an Agentic RAG system requires understanding the metrics and benchmarks used to validate it. Evaluating agent-driven information seeking is notoriously difficult because standard datasets often rely on single-hop facts that do not stress-test iterative retrieval (Xi et al., 2025). Google evaluated their system using FramesQA in a cross-corpus setting\u2014forcing the Planner Agent to choose the correct database out of multiple distracting datasets.\n\n(2025). InfoDeepSeek: Benchmarking Agentic Information Seeking for Retrieval-Augmented Generation. arXiv. https://doi.org/10.48550/arxiv.2505.15872\nCited by: 5\n\nEvaluating agent-driven information seeking is notoriously difficult because standard datasets often rely on single-hop facts that do not stress-test iterative retrieval (Xi et al., 2025). Google evaluated their system using FramesQA in a cross-corpus setting\u2014forcing the Planner Agent to choose the correct database out of multiple distracting datasets. Their system achieved over 90% accuracy by refusing to \"guess\" when data was missing, opting instead to iterate. When building your PoC, you should prioritize evaluation datasets that demand aggregation across multiple documents to accurately measure the success of your Sufficient Context loop. Roadmap for Building Your PoC\nTo build this locally or in a cloud environment, you should utilize a graph-based agent framework (like LangGraph or AutoGen) that supports cyclic workflows and state management. 1.Define a Cross-Corpus Use Case:Avoid single-document QA.\n\nReferences\nLiang, J., Su, G., Lin, H., Wu, Y., Zhao, R., & Li, Z. (2025). Reasoning RAG via System 1 or System 2: A Survey on Reasoning Agentic Retrieval-Augmented Generation for Industry Challenges. arXiv. https://doi.org/10.48550/arxiv.2506.10408\nCited by: 28\nSingh, A., Ehtesham, A., Kumar, S., & Khoei, T. T. (2025). Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG.\n\nCore Architecture of Google's Agentic RAGWebsite\nBuilding a Proof of Concept (PoC) based on Google\u2019s Gemini Enterprise Agentic RAG framework requires shifting from a linear search paradigm to a dynamic, multi-agent orchestration model. Traditional, \"vanilla\" Retrieval-Augmented Generation (RAG) systems operate on a single-step retrieval process that frequently fails when handling multi-source, multi-hop queries. In real-world enterprise environments, information is rarely centralized; it is scattered across different \"islands\" of data. To address these limitations, the field is rapidly shifting toward Agentic RAG, which embeds autonomous decision-making, planning, and adaptive tool use directly into the retrieval loop (Singh et al., 2025). This approach mirrors \"System 2\" cognitive thinking\u2014enabling slow, deliberative, and adaptive reasoning where the model actively identifies knowledge gaps and iterates its search strategy rather than executing a static pipeline (Liang et al., 2025). Here is the context, architectural breakdown, and a practical roadmap for building a PoC that replicates the methodologies outlined in the Google Research publication.",
+  "fallback_used": false
+}

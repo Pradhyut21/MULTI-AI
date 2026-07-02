@@ -1,0 +1,57 @@
+{
+  "timestamp": "2026-07-02 12:12:41",
+  "doc_id": "f9cdadb5",
+  "results": [
+    {
+      "case_name": "General Architecture Query (Should be sufficient)",
+      "query": "Explain Google's Agentic RAG architecture and the role of the Sufficient Context Agent.",
+      "expected_sufficient": true,
+      "actual_sufficient": true,
+      "fallback_used": false,
+      "correctness_pass": true,
+      "formatting_pass": true,
+      "overall_status": "PASS",
+      "iterations": 1,
+      "evidence_type": "explicit",
+      "missing_information": [],
+      "reasoning_summary": "The retrieved context explicitly explains Google's Agentic RAG architecture and the role of the Sufficient Context Agent, providing a detailed overview of the system's components and their functions."
+    },
+    {
+      "case_name": "Missing Fact Query (Should be insufficient due to missing metric)",
+      "query": "What latency measurements did Google report for the Sufficient Context Agent?",
+      "expected_sufficient": false,
+      "actual_sufficient": false,
+      "fallback_used": false,
+      "correctness_pass": true,
+      "formatting_pass": true,
+      "overall_status": "PASS",
+      "iterations": 2,
+      "evidence_type": "partial",
+      "missing_information": [
+        "Specific latency measurements for the Sufficient Context Agent"
+      ],
+      "reasoning_summary": "The context discusses the Agentic RAG system and the role of the Sufficient Context Agent, but does not provide the specific latency measurements requested."
+    },
+    {
+      "case_name": "Simple role query (Should be sufficient)",
+      "query": "What is the role of the Sufficient Context Agent?",
+      "expected_sufficient": true,
+      "actual_sufficient": true,
+      "fallback_used": false,
+      "correctness_pass": true,
+      "formatting_pass": true,
+      "overall_status": "PASS",
+      "iterations": 1,
+      "evidence_type": "explicit",
+      "missing_information": [],
+      "reasoning_summary": "The context explicitly describes the role of the Sufficient Context Agent in the Agentic RAG architecture."
+    },
+    {
+      "case_name": "Invalid doc_id (Should 404)",
+      "query": "What is the role of the Sufficient Context Agent?",
+      "expected_status": 404,
+      "actual_status": 404,
+      "outcome": "PASSED"
+    }
+  ]
+}

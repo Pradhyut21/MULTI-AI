@@ -1,0 +1,38 @@
+{
+  "d74f7225": {
+    "doc_id": "d74f7225",
+    "file_name": "Core Architecture of Google's Agentic RAG (1).docx",
+    "uploaded_at": "2026-06-22T16:45:54.949726Z",
+    "num_chunks": 15,
+    "upload_path": "data/uploads\\d74f7225_Core Architecture of Google's Agentic RAG (1).docx",
+    "index_path": "data/indexes\\d74f7225.index",
+    "chunks_path": "data/indexes\\d74f7225_chunks.pkl",
+    "chunk_size": 6,
+    "overlap": 2,
+    "embedding_model": "all-MiniLM-L6-v2"
+  },
+  "ba319a04": {
+    "doc_id": "ba319a04",
+    "file_name": "Pradhyut_Resume 123.pdf",
+    "uploaded_at": "2026-07-01T07:57:23.015066Z",
+    "num_chunks": 4,
+    "upload_path": "data/uploads\\ba319a04_Pradhyut_Resume 123.pdf",
+    "index_path": "data/indexes\\ba319a04.index",
+    "chunks_path": "data/indexes\\ba319a04_chunks.pkl",
+    "chunk_size": 6,
+    "overlap": 2,
+    "embedding_model": "all-MiniLM-L6-v2"
+  },
+  "smartcomm": {
+    "doc_id": "smartcomm",
+    "file_name": "smart_community_safety_sops.txt",
+    "uploaded_at": "2026-07-01T18:42:12.452041Z",
+    "num_chunks": 10,
+    "upload_path": "data\\uploads\\smart_community_safety_sops.txt",
+    "index_path": "data\\indexes\\smartcomm.index",
+    "chunks_path": "data\\indexes\\smartcomm_chunks.pkl",
+    "chunk_size": 6,
+    "overlap": 2,
+    "embedding_model": "all-MiniLM-L6-v2"
+  }
+}
